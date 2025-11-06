@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/housekeeping/static/css/main.bb7d1e73.css",
+    "main.js": "/housekeeping/static/js/main.efb22385.js",
+    "static/js/453.edd9c0a0.chunk.js": "/housekeeping/static/js/453.edd9c0a0.chunk.js",
+    "static/media/housecleaning.jpeg": "/housekeeping/static/media/housecleaning.346a7d0afb5e708afb1f.jpeg",
+    "static/media/logo.png": "/housekeeping/static/media/logo.431d8973e22ed9cb0f05.png",
+    "index.html": "/housekeeping/index.html",
+    "main.bb7d1e73.css.map": "/housekeeping/static/css/main.bb7d1e73.css.map",
+    "main.efb22385.js.map": "/housekeeping/static/js/main.efb22385.js.map",
+    "453.edd9c0a0.chunk.js.map": "/housekeeping/static/js/453.edd9c0a0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bb7d1e73.css",
+    "static/js/main.efb22385.js"
+  ]
+}

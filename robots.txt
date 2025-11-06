@@ -1,0 +1,6 @@
+# Allow all search engines to crawl everything
+User-agent: *
+Allow: /
+
+# Your sitemap (if you have one)
+Sitemap: https://pushpalotterys.com/sitemap.xml
